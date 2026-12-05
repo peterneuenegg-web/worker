@@ -7,27 +7,6 @@
   "_contentHashes": {},
   "_tweets": [
     {
-      "id": "2124065694853861821",
-      "lang": "de",
-      "type": "clear",
-      "postedAt": 1795251702035,
-      "deleteAfter": 1796461302035
-    },
-    {
-      "id": "2124065699094245542",
-      "lang": "fr",
-      "type": "clear",
-      "postedAt": 1795251702035,
-      "deleteAfter": 1796461302035
-    },
-    {
-      "id": "2124065703854743874",
-      "lang": "it",
-      "type": "clear",
-      "postedAt": 1795251702035,
-      "deleteAfter": 1796461302035
-    },
-    {
       "id": "2124161208077214105",
       "lang": "de",
       "type": "warning",
