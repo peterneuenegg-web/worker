@@ -1,32 +1,10 @@
 {
-  "340122": 1795274474564,
   "_lastPostedAt": 1795509962583,
   "_lastPostType": "clear",
   "_lastPreInfoTargetDate": "2026-08-28",
   "_postedPreInfoDates": {},
   "_contentHashes": {},
   "_tweets": [
-    {
-      "id": "2124161208077214105",
-      "lang": "de",
-      "type": "warning",
-      "postedAt": 1795274474564,
-      "deleteAfter": 1796648400000
-    },
-    {
-      "id": "2124161212913189084",
-      "lang": "fr",
-      "type": "warning",
-      "postedAt": 1795274474564,
-      "deleteAfter": 1796648400000
-    },
-    {
-      "id": "2124161218659365147",
-      "lang": "it",
-      "type": "warning",
-      "postedAt": 1795274474564,
-      "deleteAfter": 1796648400000
-    },
     {
       "id": "2125148918875074656",
       "lang": "de",
