@@ -4,27 +4,5 @@
   "_lastPreInfoTargetDate": "2026-08-28",
   "_postedPreInfoDates": {},
   "_contentHashes": {},
-  "_tweets": [
-    {
-      "id": "2125148918875074656",
-      "lang": "de",
-      "type": "clear",
-      "postedAt": 1795509962583,
-      "deleteAfter": 1796719562583
-    },
-    {
-      "id": "2125148922872320002",
-      "lang": "fr",
-      "type": "clear",
-      "postedAt": 1795509962583,
-      "deleteAfter": 1796719562583
-    },
-    {
-      "id": "2125148927330787440",
-      "lang": "it",
-      "type": "clear",
-      "postedAt": 1795509962583,
-      "deleteAfter": 1796719562583
-    }
-  ]
+  "_tweets": []
 }
