@@ -1,8 +1,33 @@
 {
-  "_lastPostedAt": 1795509962583,
-  "_lastPostType": "clear",
+  "341239": 1797565266406,
+  "_lastPostedAt": 1797565266406,
+  "_lastPostType": "warning",
   "_lastPreInfoTargetDate": "2026-08-28",
   "_postedPreInfoDates": {},
-  "_contentHashes": {},
-  "_tweets": []
+  "_contentHashes": {
+    "123|slipperiness|2": 1797565266406
+  },
+  "_tweets": [
+    {
+      "id": "2133769487493328941",
+      "lang": "de",
+      "type": "warning",
+      "postedAt": 1797565266406,
+      "deleteAfter": 1798873200000
+    },
+    {
+      "id": "2133769491981242767",
+      "lang": "fr",
+      "type": "warning",
+      "postedAt": 1797565266406,
+      "deleteAfter": 1798873200000
+    },
+    {
+      "id": "2133769496200667580",
+      "lang": "it",
+      "type": "warning",
+      "postedAt": 1797565266406,
+      "deleteAfter": 1798873200000
+    }
+  ]
 }
