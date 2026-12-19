@@ -1,11 +1,12 @@
 {
   "341239": 1797565266406,
-  "_lastPostedAt": 1797565266406,
+  "341240": 1797673846185,
+  "_lastPostedAt": 1797673846185,
   "_lastPostType": "warning",
   "_lastPreInfoTargetDate": "2026-08-28",
   "_postedPreInfoDates": {},
   "_contentHashes": {
-    "123|slipperiness|2": 1797565266406
+    "123|slipperiness|2": 1797673846185
   },
   "_tweets": [
     {
@@ -28,6 +29,27 @@
       "type": "warning",
       "postedAt": 1797565266406,
       "deleteAfter": 1798873200000
+    },
+    {
+      "id": "2134224904220537204",
+      "lang": "de",
+      "type": "warning",
+      "postedAt": 1797673846185,
+      "deleteAfter": 1798963200000
+    },
+    {
+      "id": "2134224908427378733",
+      "lang": "fr",
+      "type": "warning",
+      "postedAt": 1797673846185,
+      "deleteAfter": 1798963200000
+    },
+    {
+      "id": "2134224912789414142",
+      "lang": "it",
+      "type": "warning",
+      "postedAt": 1797673846185,
+      "deleteAfter": 1798963200000
     }
   ]
 }
