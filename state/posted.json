@@ -3,13 +3,15 @@
   "341240": 1797673846185,
   "341241": 1797774039895,
   "341242": 1797774039895,
-  "341243": 1797949256880,
-  "_lastPostedAt": 1797949256880,
+  "341243": 1798042849688,
+  "341244": 1798042849688,
+  "_lastPostedAt": 1798042849688,
   "_lastPostType": "warning",
   "_lastPreInfoTargetDate": "2026-08-28",
   "_postedPreInfoDates": {},
   "_contentHashes": {
-    "86|wind|2": 1797949256880
+    "86|wind|2": 1798042849688,
+    "71|wind|2": 1798042849688
   },
   "_tweets": [
     {
@@ -115,6 +117,27 @@
       "lang": "it",
       "type": "warning",
       "postedAt": 1797949256880,
+      "deleteAfter": 1799449200000
+    },
+    {
+      "id": "2135772613745971611",
+      "lang": "de",
+      "type": "warning",
+      "postedAt": 1798042849688,
+      "deleteAfter": 1799449200000
+    },
+    {
+      "id": "2135772619970388063",
+      "lang": "fr",
+      "type": "warning",
+      "postedAt": 1798042849688,
+      "deleteAfter": 1799449200000
+    },
+    {
+      "id": "2135772625045434489",
+      "lang": "it",
+      "type": "warning",
+      "postedAt": 1798042849688,
       "deleteAfter": 1799449200000
     }
   ]
