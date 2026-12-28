@@ -6,13 +6,11 @@
   "341243": 1798042849688,
   "341244": 1798042849688,
   "341265": 1798289455550,
-  "_lastPostedAt": 1798289455550,
-  "_lastPostType": "warning",
+  "_lastPostedAt": 1798499001128,
+  "_lastPostType": "clear",
   "_lastPreInfoTargetDate": "2026-08-28",
   "_postedPreInfoDates": {},
-  "_contentHashes": {
-    "86|wind|2": 1798289455550
-  },
+  "_contentHashes": {},
   "_tweets": [
     {
       "id": "2133769487493328941",
@@ -181,6 +179,27 @@
       "type": "warning",
       "postedAt": 1798289455550,
       "deleteAfter": 1799708400000
+    },
+    {
+      "id": "2137685852138451372",
+      "lang": "de",
+      "type": "clear",
+      "postedAt": 1798499001128,
+      "deleteAfter": 1799708601128
+    },
+    {
+      "id": "2137685858153054226",
+      "lang": "fr",
+      "type": "clear",
+      "postedAt": 1798499001128,
+      "deleteAfter": 1799708601128
+    },
+    {
+      "id": "2137685863127540114",
+      "lang": "it",
+      "type": "clear",
+      "postedAt": 1798499001128,
+      "deleteAfter": 1799708601128
     }
   ]
 }
